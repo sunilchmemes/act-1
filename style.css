@@ -131,6 +131,13 @@ input[type="submit"]:hover {
     background-color: #E7FFD5;
 }
 
+.blog-date {
+    text-align: center;
+    color: #A8C99A;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
 @media (max-width: 600px) {
 
     .image-grid {
@@ -157,10 +164,16 @@ input[type="submit"]:hover {
     }
 }
 
+@media screen and (max-width: 900px) and (orientation: landscape) {
+    header {
+        width: 100%;
+        box-sizing: border-box;
+        margin: 0;
+    }
 
-.blog-date {
-    text-align: center;
-    color: #A8C99A;
-    font-size: 14px;
-    margin-bottom: 20px;
+    body {
+        width: 100%;
+        margin: 0;
+        padding: 0;
+    }
 }
