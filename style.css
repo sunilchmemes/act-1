@@ -48,13 +48,24 @@ nav a:hover {
     text-align: center;
     margin: 20px;
     border: 2px solid #A8C99A;
+    box-sizing: border-box;
+    overflow: hidden;
 }
 
 .content h2 {
     color: #F7FFF2;
 }
 
-/* Gallery layout */
+.content img {
+    width: 200px;
+    height: 200px;
+    max-width: 100%;
+    object-fit: contain;
+    object-position: center;
+    display: block;
+    margin: 0 auto;
+}
+
 .image-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -95,7 +106,6 @@ img {
     margin-right: auto;
 }
 
-/* Contact form */
 form {
     background-color: #244B36;
     color: #F7FFF2;
